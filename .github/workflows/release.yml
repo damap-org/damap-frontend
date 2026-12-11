@@ -1,4 +1,4 @@
-name: release
+name: Release
 
 env:
   REGISTRY: ghcr.io
@@ -21,6 +21,7 @@ permissions:
 
 jobs:
   container-build-publish:
+    name: Build and publish image
     runs-on: ubuntu-latest
 
     steps:
