@@ -4,12 +4,9 @@ permissions:
   contents: read
 
 on:
-  push:
-    branches:
-      - master
-      - next
   pull_request:
   workflow_dispatch:
+  workflow_call:
 
 jobs:
   ci:
