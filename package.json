@@ -34,7 +34,7 @@
     "@angular/cli": "22.0.1",
     "@angular/common": "22.0.1",
     "@angular/compiler": "22.0.1",
-    "@angular/core": "22.0.1",
+    "@angular/core": "22.3.3",
     "@angular/forms": "22.0.1",
     "@angular/material": "22.0.1",
     "@angular/material-moment-adapter": "22.0.1",
